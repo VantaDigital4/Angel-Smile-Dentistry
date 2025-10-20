@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Angel Smile Dentistry offers compassionate, modern dental care for families in Angel City. Discover preventive, cosmetic, and restorative services in a calm, community-focused space."
+  />
+  <title>Angel Smile Dentistry | Your Community Dental Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <div class="container nav-container">
+      <div class="logo">Angel Smile Dentistry</div>
+      <nav class="nav-links" id="primary-navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#team">Team</a>
+        <a href="#community">Community</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-accent" href="#appointment">Book Online</a>
+      <button class="mobile-menu" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="hero-label">Caring for Smiles Since 2005</span>
+          <h1>Where Bright Smiles Begin &amp; Healthy Habits Grow</h1>
+          <p>
+            Discover a welcoming dental home centered on comfort, compassion, and modern care.
+            From family checkups to advanced cosmetic treatments, we craft confident smiles for every generation.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#appointment">Schedule Your Visit</a>
+            <a class="btn btn-outline" href="#virtual-tour">Take a Virtual Tour</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>1K+</strong>
+              <span>Neighbors smiling brighter</span>
+            </div>
+            <div>
+              <strong>4.9★</strong>
+              <span>Community-reviewed care</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>Emergency text line</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="card-header">
+            <h2>Request an Appointment</h2>
+            <p>Your smile journey starts here.</p>
+          </div>
+          <form class="card-form" id="appointment">
+            <label>
+              Preferred Date
+              <input type="date" name="date" />
+            </label>
+            <label>
+              Preferred Time
+              <input type="time" name="time" />
+            </label>
+            <label>
+              Service Interest
+              <select name="service">
+                <option>Comprehensive Exam</option>
+                <option>Teeth Whitening</option>
+                <option>Invisalign® Clear Aligners</option>
+                <option>Dental Implants</option>
+                <option>Pediatric Dentistry</option>
+              </select>
+            </label>
+            <label>
+              Your Name
+              <input type="text" name="name" placeholder="Full Name" />
+            </label>
+            <label>
+              Contact Email
+              <input type="email" name="email" placeholder="you@email.com" />
+            </label>
+            <button type="submit" class="btn btn-primary">Submit Request</button>
+            <small>We’ll confirm your visit within one business day.</small>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-bar">
+      <div class="container trust-container">
+        <span>Trusted by families across Angel City</span>
+        <div class="partners">
+          <img src="https://dummyimage.com/120x40/5ab1a3/ffffff&text=Delta+Dental" alt="Delta Dental" />
+          <img src="https://dummyimage.com/120x40/5ab1a3/ffffff&text=Smile+Plan" alt="Smile Plan" />
+          <img src="https://dummyimage.com/120x40/5ab1a3/ffffff&text=Care+Plus" alt="Care Plus" />
+          <img src="https://dummyimage.com/120x40/5ab1a3/ffffff&text=HealthFirst" alt="HealthFirst" />
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container section-head">
+        <span class="section-label">Complete Care</span>
+        <h2>Every Smile Deserves a Personalized Plan</h2>
+        <p>
+          From preventive care to smile makeovers, our team combines gentle touch with advanced technology to deliver
+          dentistry tailored to your goals.
+        </p>
+      </div>
+      <div class="container service-grid">
+        <article class="service-card">
+          <div class="icon">🦷</div>
+          <h3>Preventive Wellness</h3>
+          <p>Comprehensive exams, digital X-rays, and hygiene visits designed to keep your smile strong.</p>
+          <a href="#appointment" class="text-link">Book a wellness visit →</a>
+        </article>
+        <article class="service-card">
+          <div class="icon">😁</div>
+          <h3>Cosmetic Enhancements</h3>
+          <p>Whitening, bonding, and porcelain veneers to craft luminous, confident smiles.</p>
+          <a href="#appointment" class="text-link">Start your smile design →</a>
+        </article>
+        <article class="service-card">
+          <div class="icon">🧒</div>
+          <h3>Pediatric Comfort</h3>
+          <p>Kid-friendly visits with gentle guidance to build healthy habits from the first tooth.</p>
+          <a href="#appointment" class="text-link">Schedule a happy visit →</a>
+        </article>
+        <article class="service-card">
+          <div class="icon">🛠️</div>
+          <h3>Restorative Solutions</h3>
+          <p>Implants, crowns, and same-day restorations that restore function with natural-looking results.</p>
+          <a href="#appointment" class="text-link">Restore with confidence →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience" id="about">
+      <div class="container experience-grid">
+        <div class="experience-media">
+          <div class="video-placeholder" id="virtual-tour">
+            <span>Virtual Tour</span>
+            <button class="play-button" aria-label="Play tour video">▶</button>
+          </div>
+        </div>
+        <div class="experience-content">
+          <span class="section-label">The Angel Smile Difference</span>
+          <h2>Comfort-first dentistry with a calming touch</h2>
+          <p>
+            Step into a serene space designed for relaxation. Enjoy aromatherapy, plush treatment lounges, and digital
+            tools that make every visit smooth and stress-free.
+          </p>
+          <ul class="feature-list">
+            <li>Complimentary comfort menu with blankets, headphones, and refreshments.</li>
+            <li>State-of-the-art technology including 3D imaging and same-day crowns.</li>
+            <li>Flexible scheduling with evening and Saturday availability.</li>
+          </ul>
+          <div class="experience-cta">
+            <a class="btn btn-primary" href="#appointment">Experience the Difference</a>
+            <a class="btn btn-outline" href="#virtual-tour">Take the Virtual Tour</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="membership" id="membership">
+      <div class="container membership-card">
+        <div class="membership-content">
+          <span class="section-label">Angel Smile Club</span>
+          <h2>Membership designed to make proactive care simple</h2>
+          <p>
+            No insurance? No worries. Join our in-house membership for routine checkups, discounts on treatment, and
+            exclusive perks for every member of your family.
+          </p>
+        </div>
+        <div class="membership-details">
+          <div>
+            <h3>Adult Plan</h3>
+            <p class="price">$29/mo</p>
+            <ul>
+              <li>2 exams &amp; cleanings</li>
+              <li>Annual whitening kit</li>
+              <li>15% off additional treatments</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Kids Plan</h3>
+            <p class="price">$19/mo</p>
+            <ul>
+              <li>2 happy visits</li>
+              <li>Fluoride &amp; sealants</li>
+              <li>Orthodontic growth assessments</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Perks</h3>
+            <p class="price">Always</p>
+            <ul>
+              <li>No deductibles or annual maximums</li>
+              <li>Same-day emergency visits</li>
+              <li>Priority scheduling for families</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team" id="team">
+      <div class="container section-head">
+        <span class="section-label">Meet the Team</span>
+        <h2>Compassionate experts guiding your smile journey</h2>
+        <p>Our clinicians and care guides partner with you to deliver transparent, collaborative dentistry.</p>
+      </div>
+      <div class="container team-grid">
+        <article class="team-member">
+          <img src="https://dummyimage.com/320x380/f8f7f2/2e2e2e&text=Dr.+Avery+Lopez" alt="Dr. Avery Lopez" />
+          <h3>Dr. Avery Lopez</h3>
+          <p>Founder &amp; Cosmetic Dentist</p>
+          <span>“Smile transformation should feel like catching up with a friend.”</span>
+        </article>
+        <article class="team-member">
+          <img src="https://dummyimage.com/320x380/f8f7f2/2e2e2e&text=Dr.+Riya+Chen" alt="Dr. Riya Chen" />
+          <h3>Dr. Riya Chen</h3>
+          <p>Pediatric Specialist</p>
+          <span>“Little smiles deserve big celebrations at every milestone.”</span>
+        </article>
+        <article class="team-member">
+          <img src="https://dummyimage.com/320x380/f8f7f2/2e2e2e&text=Dr.+Noah+Taylor" alt="Dr. Noah Taylor" />
+          <h3>Dr. Noah Taylor</h3>
+          <p>Implant &amp; Restorative Dentist</p>
+          <span>“Precision dentistry that restores confidence for life.”</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials" id="reviews">
+      <div class="container testimonials-container">
+        <div class="section-head align-left">
+          <span class="section-label">Patient Love</span>
+          <h2>Angel Smile stories from our community</h2>
+          <p>We’re honored to be part of each patient’s smile journey. Hear their experiences in their own words.</p>
+          <a class="btn btn-outline" href="#appointment">Join our smile family</a>
+        </div>
+        <div class="testimonial-cards">
+          <article>
+            <p>“The team made my Invisalign treatment so easy, and the results blew me away. I actually love coming in!”</p>
+            <span>— Jordan M.</span>
+          </article>
+          <article>
+            <p>“My kids ask when we can visit again. The play lounge and kindness from every staff member are unmatched.”</p>
+            <span>— Priya &amp; Family</span>
+          </article>
+          <article>
+            <p>“They handled my emergency with such calm care. I was pain-free within an hour and felt truly supported.”</p>
+            <span>— Luis G.</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="community" id="community">
+      <div class="container community-grid">
+        <div class="community-content">
+          <span class="section-label">Neighbors First</span>
+          <h2>Rooted in Angel City with heart</h2>
+          <p>
+            We proudly volunteer with local schools, sports teams, and senior centers, offering free screenings and smile
+            education programs throughout the year.
+          </p>
+          <ul class="community-list">
+            <li>Monthly "Smiles &amp; Stories" literacy events for kids.</li>
+            <li>Scholarship fund supporting future dental hygienists.</li>
+            <li>Annual community care day providing complimentary cleanings.</li>
+          </ul>
+        </div>
+        <div class="community-highlights">
+          <div class="highlight-card">
+            <strong>12+</strong>
+            <span>Local partnerships</span>
+          </div>
+          <div class="highlight-card">
+            <strong>800</strong>
+            <span>Hours volunteered in 2023</span>
+          </div>
+          <div class="highlight-card">
+            <strong>5</strong>
+            <span>School dental wellness programs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="cta">
+      <div class="container cta-card">
+        <div>
+          <span class="section-label">Ready when you are</span>
+          <h2>Your next visit is just a click away</h2>
+          <p>Experience dentistry that feels personal, proactive, and deeply rooted in community care.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#appointment">Request Appointment</a>
+          <a class="btn btn-outline" href="tel:0000000000">Call the Care Team</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container section-head">
+        <span class="section-label">FAQs</span>
+        <h2>Your questions, answered</h2>
+        <p>We’re here to help. Here are answers to the questions we hear most often from new patients.</p>
+      </div>
+      <div class="container faq-grid">
+        <article>
+          <h3>Do you accept my insurance?</h3>
+          <p>
+            We work with most major PPO plans and help maximize your benefits. Provide your details and our coordinators
+            will verify coverage before your visit.
+          </p>
+        </article>
+        <article>
+          <h3>What should I expect on my first visit?</h3>
+          <p>
+            Expect a warm welcome, comprehensive evaluation, digital imaging, and a personalized roadmap for your oral
+            health goals.
+          </p>
+        </article>
+        <article>
+          <h3>Do you offer sedation options?</h3>
+          <p>
+            Yes! We provide nitrous oxide and gentle oral sedation for eligible patients to ensure relaxed, comfortable
+            care.
+          </p>
+        </article>
+        <article>
+          <h3>How do I schedule emergency care?</h3>
+          <p>
+            Call or text our emergency line any time. We reserve daily openings to treat urgent concerns quickly.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <span class="section-label">Visit Us</span>
+          <h2>Angel Smile Dentistry</h2>
+          <p>1234 Placeholder Ave • Angel City, ST 00000</p>
+          <ul class="contact-list">
+            <li><a href="tel:0000000000">Call: (000) 000-0000</a></li>
+            <li><a href="mailto:hello@angelsmiledentistry.com">Email: hello@angelsmiledentistry.com</a></li>
+            <li><a href="#">Patient Portal</a></li>
+            <li><a href="#">Insurance &amp; Financing</a></li>
+          </ul>
+          <div class="hours">
+            <h3>Hours</h3>
+            <p>Mon – Thu: 8:00 am – 6:00 pm</p>
+            <p>Fri: 8:00 am – 2:00 pm</p>
+            <p>Sat: By appointment</p>
+          </div>
+        </div>
+        <div class="map-card">
+          <iframe title="Angel Smile Dentistry Location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509568!2d144.953735315318!3d-37.8162797420219!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ5JzAyLjYiUyAxNDTCsDU3JzE5LjQiRQ!5e0!3m2!1sen!2sau!4v1614215467084!5m2!1sen!2sau" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">Angel Smile Dentistry</div>
+        <p>Bright smiles, healthy lives, joyful community.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#team">Meet the Team</a></li>
+          <li><a href="#community">Community Impact</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Stay Connected</h3>
+        <ul class="social-links">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">Newsletter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit</h3>
+        <p>1234 Placeholder Ave<br />Angel City, ST 00000</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Angel Smile Dentistry. All rights reserved.</p>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
